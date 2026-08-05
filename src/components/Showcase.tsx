@@ -19,7 +19,7 @@ const projects = [
   {
     tech: "React + TypeScript + Vite + Three.js + React Three Fiber + Rapier + Framer Motion",
     thumbnail: "/assets/website.png",
-    github: "#",
+    github: "https://krishportfolio22.netlify.app/",
   },
   {
     tech: "HTML + CSS + JavaScript",
